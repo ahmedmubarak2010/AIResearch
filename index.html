@@ -1,141 +1,571 @@
-<!doctype html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0b1220">
-<meta name="description" content="بحث تعليمي تفاعلي عن التسلسل الهيكلي لتقنيات الذكاء الاصطناعي: AI وML وDL وGenAI، ودور المبرمج في تصنيف البريد المزعج.">
-<title>التسلسل الهيكلي لتقنيات الذكاء الاصطناعي | AI Research</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap');
-:root{--bg:#f5f7fb;--surface:#fff;--ink:#111b2e;--muted:#66748b;--line:#e5eaf2;--navy:#0b1220;--navy2:#111d33;--blue:#477cf5;--cyan:#38c9dc;--purple:#9273f4;--green:#2eb88a;--shadow:0 18px 55px rgba(17,34,62,.09);--radius:22px}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--ink);font-family:'Cairo',sans-serif;line-height:1.85}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.en{font-family:Inter,sans-serif;direction:ltr;unicode-bidi:embed;display:inline-block}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}.topbar{position:sticky;top:0;z-index:50;background:rgba(11,18,32,.92);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.08)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px;color:white}.brand{display:flex;align-items:center;gap:12px;font-weight:900;white-space:nowrap}.brandmark{width:40px;height:40px;border-radius:13px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;font-family:Inter;font-weight:800;color:white;box-shadow:0 8px 25px #477cf555}.brand small{display:block;color:#9eacc2;font:500 10px Inter;letter-spacing:1.5px}.links{display:flex;align-items:center;gap:22px;color:#c1cada;font-size:13px}.links a:hover,.links a.active{color:#fff}.nav-actions{display:flex;gap:8px}.iconbtn,.menu-btn{border:1px solid #ffffff25;background:#ffffff0c;color:white;border-radius:12px;padding:9px 12px}.menu-btn{display:none}.hero{background:radial-gradient(ellipse at 80% 10%,#3157a655,transparent 38%),radial-gradient(ellipse at 10% 90%,#247c9460,transparent 35%),linear-gradient(135deg,#0b1220,#111d33 65%,#101a2d);color:#fff;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;inset:0;opacity:.14;background-image:linear-gradient(#ffffff12 1px,transparent 1px),linear-gradient(90deg,#ffffff12 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,#000,transparent)}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:60px;padding:92px 0 100px}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid #ffffff25;background:#ffffff0b;color:#c7d8f7;padding:7px 13px;border-radius:999px;font-size:12px}.dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 5px #38c9dc22}.hero h1{font-size:clamp(38px,5.5vw,66px);line-height:1.2;letter-spacing:-1.5px;margin:22px 0 18px;font-weight:900}.gradient{background:linear-gradient(90deg,#65d9ed,#8ea7ff 55%,#b69bff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:#b8c5d9;font-size:17px;max-width:650px;margin:0 0 28px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{border:0;border-radius:13px;padding:12px 21px;font-weight:800;font-size:14px;display:inline-flex;align-items:center;justify-content:center;gap:9px;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:linear-gradient(110deg,var(--blue),#5b9cff);color:#fff;box-shadow:0 10px 28px #477cf544}.secondary{border:1px solid #ffffff30;color:#fff;background:#ffffff0c}.hero-note{display:flex;gap:22px;margin-top:35px;color:#9cabc2;font-size:12px}.hero-note strong{display:block;color:white;font:700 17px Inter}.visual{position:relative;min-height:390px;display:grid;place-items:center}.orb{position:absolute;width:310px;height:310px;border:1px solid #80a9ff44;border-radius:50%;box-shadow:0 0 80px #477cf522,inset 0 0 70px #477cf511}.orb:before,.orb:after{content:"";position:absolute;border:1px dashed #80a9ff55;border-radius:50%;inset:28px}.orb:after{inset:65px}.core{width:120px;height:120px;border-radius:35px;background:linear-gradient(135deg,#477cf5,#37c9dc);display:grid;place-items:center;font:900 28px Inter;box-shadow:0 20px 60px #477cf566;z-index:2}.node{position:absolute;z-index:3;padding:11px 16px;border:1px solid #ffffff24;background:#172944dd;backdrop-filter:blur(12px);border-radius:15px;color:white;box-shadow:0 12px 28px #0003}.node b{display:block;font:800 17px Inter}.node small{color:#a9bad1;font-size:10px}.n1{top:24px;right:45px}.n2{top:125px;left:0}.n3{bottom:38px;right:22px}.n4{bottom:90px;left:30px}.section{padding:88px 0}.section.dark{background:var(--navy);color:#fff}.section-head{max-width:720px;margin-bottom:38px}.kicker{color:var(--blue);font:800 11px Inter;letter-spacing:2px;text-transform:uppercase}.dark .kicker{color:var(--cyan)}h2{font-size:clamp(28px,4vw,42px);line-height:1.3;margin:8px 0 13px;font-weight:900}.section-head p{margin:0;color:var(--muted)}.dark .section-head p{color:#9eacc2}.question{border:1px solid #477cf533;background:linear-gradient(120deg,#edf3ff,#f7fbff);border-radius:var(--radius);padding:28px 32px;display:flex;gap:22px;align-items:flex-start}.qmark{flex:0 0 48px;height:48px;border-radius:15px;background:#477cf5;color:white;display:grid;place-items:center;font:800 24px Inter}.question h3{margin:0 0 6px;font-size:16px}.question p{margin:0;color:#33445d;font-size:18px;font-weight:700}.hierarchy{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.hierarchy-graphic{background:linear-gradient(145deg,#101b30,#182a48);padding:30px;border-radius:26px;min-height:390px;display:flex;flex-direction:column;justify-content:center;gap:12px;box-shadow:var(--shadow)}.layer{border:1px solid #ffffff24;border-radius:14px;padding:14px 18px;color:white;display:flex;align-items:center;justify-content:space-between;gap:10px;transition:.2s;cursor:pointer}.layer:hover,.layer.selected{border-color:#72c8ff;background:#ffffff13;transform:translateX(-4px)}.layer:nth-child(1){width:100%}.layer:nth-child(2){width:85%;margin:auto}.layer:nth-child(3){width:70%;margin:auto}.layer strong{font:800 19px Inter}.layer span{color:#b4c5dd;font-size:12px}.genai-note{border:1px dashed #5bd0dc;background:#163444;border-radius:14px;padding:14px 16px;color:#d4f7fb;font-size:13px;margin-top:5px}.detail-panel{padding:25px;border:1px solid var(--line);border-radius:22px;background:var(--surface);box-shadow:var(--shadow)}.detail-panel h3{font-size:25px;margin:0 0 10px}.detail-panel p{color:var(--muted);margin:0 0 15px}.tag{display:inline-flex;background:#edf3ff;color:#315fc2;border-radius:99px;padding:5px 11px;font-size:11px;font-weight:800;margin:3px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 8px 30px #10203c08;transition:.2s}.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.card-icon{width:48px;height:48px;border-radius:15px;background:#edf3ff;color:var(--blue);display:grid;place-items:center;font:800 16px Inter;margin-bottom:17px}.card h3{margin:0 0 8px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:14px}.student{display:flex;align-items:center;gap:12px;margin-top:18px;padding-top:15px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}.avatar{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#dce8ff,#d9f6f6);color:#315fc2;display:grid;place-items:center;font-weight:900}.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:25px}.step{position:relative;padding:20px 14px;background:#fff;border:1px solid var(--line);border-radius:16px;text-align:center}.step b{display:grid;place-items:center;width:34px;height:34px;margin:0 auto 10px;border-radius:11px;background:#eaf1ff;color:var(--blue);font:800 13px Inter}.step strong{font-size:13px;display:block}.step small{color:var(--muted);font-size:11px}.compare{overflow:hidden;border:1px solid var(--line);border-radius:20px;background:#fff}.compare table{width:100%;border-collapse:collapse;text-align:right}.compare th,.compare td{padding:17px 20px;border-bottom:1px solid var(--line);vertical-align:top}.compare th{background:#101b30;color:white;font-size:14px}.compare td{font-size:13px;color:#536176}.compare tr:last-child td{border:0}.compare td:first-child{font-weight:800;color:var(--ink);width:20%}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}.info-box{border-radius:20px;padding:25px;background:#fff;border:1px solid var(--line)}.info-box h3{margin:0 0 8px}.info-box p{color:var(--muted);margin:0}.warning{background:#fff8e8;border:1px solid #f2d89b;border-radius:18px;padding:20px;color:#674d18}.warning strong{display:block;margin-bottom:5px}.checklist{display:grid;gap:10px;margin-top:16px}.check{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);padding:13px 15px;border-radius:13px}.check input{accent-color:var(--blue);margin-top:8px;width:17px;height:17px}.check span{font-size:13px}.check small{display:block;color:var(--muted)}.progress{height:7px;background:#e8edf5;border-radius:99px;overflow:hidden;margin-top:15px}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan));transition:.25s}.team{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.person{padding:20px 12px;text-align:center;border:1px solid #ffffff1c;background:#ffffff08;border-radius:17px}.person .avatar{margin:0 auto 12px;width:46px;height:46px;font-size:15px}.person strong{display:block;color:white;font-size:14px}.person small{color:#9eacc2;font-size:11px}.refs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.ref{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px;display:flex;justify-content:space-between;gap:12px;align-items:center}.ref b{font-size:13px}.ref small{display:block;color:var(--muted);font-size:11px}.ref a{color:var(--blue);font-size:12px;font-weight:800;white-space:nowrap}.footer{background:#080e19;color:#9eacc2;padding:38px 0}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer strong{color:white}.footer small{font-size:11px}.backtop{position:fixed;bottom:20px;left:20px;width:45px;height:45px;border:0;border-radius:14px;background:var(--blue);color:white;box-shadow:var(--shadow);display:none}.backtop.show{display:block}.menu-open .links{display:flex}
-@media(max-width:900px){.links{gap:12px;font-size:11px}.hero-grid{gap:20px}.cards{grid-template-columns:repeat(2,1fr)}.team{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:700px){.wrap{width:min(100% - 28px,560px)}.nav{height:66px}.menu-btn{display:block}.links{display:none;position:absolute;top:66px;right:0;left:0;padding:18px 22px;background:#0b1220;flex-direction:column;align-items:stretch;border-top:1px solid #ffffff18}.links.open{display:flex}.nav-actions .iconbtn{display:none}.hero-grid{grid-template-columns:1fr;padding:65px 0 55px}.hero h1{font-size:42px}.hero p{font-size:15px}.visual{min-height:320px;transform:scale(.88);margin:-8px 0}.section{padding:65px 0}.hierarchy{grid-template-columns:1fr}.hierarchy-graphic{min-height:330px}.cards,.two-col,.refs{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}.team{grid-template-columns:repeat(2,1fr)}.question{padding:20px;gap:13px}.question p{font-size:15px}.compare{overflow-x:auto}.compare table{min-width:650px}.footer-inner{align-items:flex-start;flex-direction:column}.hero-note{gap:14px}.n1{right:20px}.n2{left:0}.n3{right:5px}.n4{left:5px}}
-</style>
-</head>
-<body>
-<header class="topbar"><div class="wrap nav">
-<a class="brand" href="#home"><span class="brandmark">AI</span><span>AI RESEARCH<small>TECHNOLOGY HIERARCHY</small></span></a>
-<nav class="links" id="navlinks"><a href="#home">الرئيسية</a><a href="#hierarchy">التسلسل الهيكلي</a><a href="#traditional">البرمجة التقليدية</a><a href="#machine">التعلم الآلي</a><a href="#deep">التعلم العميق</a><a href="#genai">GenAI</a><a href="#team">الفريق</a></nav>
-<div class="nav-actions"><a class="iconbtn" href="#references">المراجع ↗</a><button class="menu-btn" id="menubtn" aria-label="فتح القائمة">☰</button></div>
-</div></header>
-<main>
-<section class="hero" id="home"><div class="wrap hero-grid">
-<div><span class="eyebrow"><i class="dot"></i> مشروع بحثي تعليمي · البرمجة والذكاء الاصطناعي</span>
-<h1>من القواعد الصريحة<br>إلى <span class="gradient">الذكاء التوليدي</span></h1>
-<p>رحلة لفهم التسلسل الهيكلي لتقنيات الذكاء الاصطناعي، وكيف يتغير دور المبرمج من كتابة القواعد إلى تدريب النماذج وتقييم مخرجاتها.</p>
-<div class="actions"><a class="btn primary" href="#hierarchy">استكشف التقنيات <span>←</span></a><a class="btn secondary" href="#research-question">اقرأ سؤال البحث</a></div>
-<div class="hero-note"><div><strong>04</strong> تقنيات رئيسية</div><div><strong>05</strong> أقسام بحثية</div><div><strong>01</strong> مشكلة تطبيقية</div></div>
-</div>
-<div class="visual" aria-label="رسم توضيحي لتقنيات الذكاء الاصطناعي"><div class="orb"></div><div class="core">AI</div><div class="node n1"><b>ML</b><small>Machine Learning</small></div><div class="node n2"><b>DL</b><small>Deep Learning</small></div><div class="node n3"><b>GenAI</b><small>Generative AI</small></div><div class="node n4"><b>RULES</b><small>Traditional Code</small></div></div>
-</div></section>
-<section class="section" id="research-question"><div class="wrap">
-<div class="section-head"><span class="kicker">RESEARCH QUESTION</span><h2>السؤال الرئيسي للبحث</h2><p>نستخدم مشكلة واحدة — تصنيف رسائل البريد الإلكتروني المزعجة — لفهم اختلاف دور المبرمج بين النهجين.</p></div>
-<div class="question"><div class="qmark">؟</div><div><h3>السؤال البحثي</h3><p>إلى أي مدى يختلف دور المبرمج في كتابة القواعد صراحةً (البرمجة التقليدية) عن دوره في تدريب نموذج تعلم آلي عند حل مشكلة تصنيف البريد الإلكتروني المزعج؟</p></div></div>
-</div></section>
-<section class="section dark" id="hierarchy"><div class="wrap">
-<div class="section-head"><span class="kicker">THE BIG PICTURE</span><h2>كيف ترتبط تقنيات الذكاء الاصطناعي؟</h2><p>اضغط على كل تقنية لعرض تعريف مبسط وعلاقتها بباقي المفاهيم.</p></div>
-<div class="hierarchy">
-<div class="hierarchy-graphic">
-<button class="layer selected" data-topic="ai"><strong>AI</strong><span>الذكاء الاصطناعي · المجال الأوسع</span></button>
-<button class="layer" data-topic="ml"><strong>ML</strong><span>التعلم الآلي · التعلم من البيانات</span></button>
-<button class="layer" data-topic="dl"><strong>DL</strong><span>التعلم العميق · الشبكات العصبية</span></button>
-<div class="genai-note"><b class="en">GenAI</b> — الذكاء الاصطناعي التوليدي: يركز على إنشاء محتوى جديد، وغالبًا ما يعتمد على نماذج تعلم عميق. ليس «طبقة» رابعة متداخلة بنفس طريقة AI وML وDL.</div>
-</div>
-<div class="detail-panel" id="topic-panel"><span class="tag">المجال الأوسع</span><h3>Artificial Intelligence (AI)</h3><p>الذكاء الاصطناعي هو المجال الذي يهتم ببناء أنظمة تنفذ مهامًا تتطلب عادةً قدرات مثل الاستدلال أو التنبؤ أو فهم اللغة أو اتخاذ القرار.</p><p><b>مثال:</b> نظام يحدد ما إذا كانت رسالة البريد الإلكتروني مزعجة أو عادية.</p></div>
-</div>
-</div></section>
-<section class="section" id="traditional"><div class="wrap">
-<div class="section-head"><span class="kicker">01 · TRADITIONAL PROGRAMMING</span><h2>البرمجة التقليدية: المبرمج يكتب القواعد</h2><p>في هذا النهج يحدد المبرمج قواعد واضحة، ويطبقها البرنامج على كل رسالة واردة.</p></div>
-<div class="cards">
-<article class="card"><div class="card-icon">01</div><h3>تحديد المؤشرات</h3><p>يحدد المبرمج علامات قد تشير إلى الرسائل المزعجة، مثل كلمات متكررة أو روابط غير معتادة أو بيانات مرسل مشبوهة.</p></article>
-<article class="card"><div class="card-icon">02</div><h3>كتابة القواعد</h3><p>يحوّل المبرمج هذه المؤشرات إلى شروط منطقية صريحة باستخدام تعليمات مثل IF وELSE.</p></article>
-<article class="card"><div class="card-icon">03</div><h3>إصدار التصنيف</h3><p>يفحص البرنامج الرسالة وفق القواعد المحددة، ثم يصنفها «مزعجة» أو «عادية». ويحتاج المبرمج لتعديل القواعد عند ظهور أنماط جديدة.</p></article>
-</div>
-<div class="steps"><div class="step"><b>1</b><strong>رسالة واردة</strong><small>Input email</small></div><div class="step"><b>2</b><strong>فحص القواعد</strong><small>Rule checking</small></div><div class="step"><b>3</b><strong>مطابقة الشروط</strong><small>IF / ELSE</small></div><div class="step"><b>4</b><strong>اتخاذ القرار</strong><small>Decision</small></div><div class="step"><b>5</b><strong>التصنيف</strong><small>Spam / Not spam</small></div></div>
-</div></section>
-<section class="section" style="background:#edf2fa" id="machine"><div class="wrap">
-<div class="section-head"><span class="kicker">02 · MACHINE LEARNING</span><h2>التعلم الآلي: النموذج يتعلم من البيانات</h2><p>بدل كتابة كل قاعدة يدويًا، يجهز المبرمج بيانات أمثلة ويستخدمها لتدريب نموذج يتعلم الأنماط.</p></div>
-<div class="steps"><div class="step"><b>1</b><strong>جمع البيانات</strong><small>رسائل بريد متنوعة</small></div><div class="step"><b>2</b><strong>تسمية البيانات</strong><small>مزعجة / عادية</small></div><div class="step"><b>3</b><strong>التدريب</strong><small>تعلم الأنماط</small></div><div class="step"><b>4</b><strong>الاختبار</strong><small>بيانات لم يرها</small></div><div class="step"><b>5</b><strong>التصنيف</strong><small>توقع النموذج</small></div></div>
-<div class="two-col" style="margin-top:22px"><div class="info-box"><h3>دور المبرمج</h3><p>اختيار البيانات المناسبة، وتنظيفها وتسميتها، واختيار النموذج وإعداد التدريب، ثم تقييم الأداء وتحسينه ومراقبة الأخطاء.</p></div><div class="info-box"><h3>لماذا جودة البيانات مهمة؟</h3><p>البيانات غير الدقيقة أو غير المتوازنة أو ذات التصنيفات الخاطئة قد تجعل النموذج يتعلم أنماطًا مضللة، فتتراجع قدرته على تصنيف رسائل جديدة.</p></div></div>
-</div></section>
-<section class="section" id="deep"><div class="wrap">
-<div class="section-head"><span class="kicker">03 · DEEP LEARNING</span><h2>التعلم العميق والشبكات العصبية</h2><p>فرع من التعلم الآلي يستخدم شبكات عصبية ذات طبقات متعددة لتعلم تمثيلات وأنماط معقدة من البيانات.</p></div>
-<div class="hierarchy">
-<div class="hierarchy-graphic" style="min-height:320px;align-items:center">
-<div style="width:100%;max-width:390px;text-align:center;color:#d8e5f8"><div class="tag">طبقة الإدخال</div><div style="display:flex;justify-content:space-around;margin:12px 0"><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i></div><div style="height:1px;background:#6e8bb5;margin:10px 0"></div><div class="tag">طبقات مخفية</div><div style="display:flex;justify-content:space-around;margin:14px 0"><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i></div><div style="display:flex;justify-content:space-around;margin:14px 0"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div><div style="height:1px;background:#6e8bb5;margin:10px 0"></div><div class="tag">طبقة الإخراج</div><div style="margin-top:12px;color:#9fb6d8;font-size:12px">احتمال: مزعجة / عادية</div></div>
-</div>
-<div class="detail-panel"><h3>كيف تعمل بصورة مبسطة؟</h3><p>تستقبل طبقة الإدخال البيانات، ثم تعالج الطبقات المخفية الإشارات وتتعلم الأنماط، وتنتج طبقة الإخراج توقعًا أو تصنيفًا.</p><p><b>دور المبرمج:</b> إعداد البيانات، واختيار بنية الشبكة، وضبط عملية التدريب، وقياس الأداء، ومعالجة مشكلات مثل فرط التعلّم.</p><p><b>تنبيه علمي:</b> تشبيه الشبكات العصبية بالدماغ البشري يساعد على التصور فقط؛ فهي لا تعمل بالطريقة نفسها التي يعمل بها الدماغ.</p></div>
-</div>
-</div></section>
-<section class="section dark" id="comparison"><div class="wrap">
-<div class="section-head"><span class="kicker">04 · COMPARISON</span><h2>البرمجة التقليدية مقابل التعلم الآلي</h2><p>الاختلاف الأساسي هو ما يقدمه الإنسان للنظام: قواعد مكتوبة أم بيانات يتعلم منها النموذج.</p></div>
-<div class="compare"><table><thead><tr><th>معيار المقارنة</th><th>البرمجة التقليدية</th><th>التعلم الآلي</th></tr></thead><tbody>
-<tr><td>المهمة الرئيسية</td><td>كتابة قواعد وشروط صريحة لحل المشكلة.</td><td>إعداد البيانات وتدريب نموذج لاكتشاف الأنماط.</td></tr>
-<tr><td>المدخلات الأساسية</td><td>البيانات + القواعد التي كتبها المبرمج.</td><td>بيانات التدريب، وغالبًا تكون مصحوبة بتسميات في التعلم بإشراف.</td></tr>
-<tr><td>التعامل مع الأنماط الجديدة</td><td>قد يتطلب تعديل القواعد يدويًا.</td><td>قد يعمم النموذج على أمثلة جديدة إذا كانت بيانات التدريب مناسبة.</td></tr>
-<tr><td>دور المبرمج</td><td>تحليل المشكلة وصياغة الشروط واختبارها.</td><td>جمع البيانات وتجهيزها واختيار النموذج وتدريبه وتقييمه.</td></tr>
-<tr><td>التفسير</td><td>القواعد المكتوبة غالبًا واضحة ومباشرة.</td><td>قد يكون تفسير بعض النماذج أصعب، حسب نوع النموذج.</td></tr>
-</tbody></table></div>
-<p style="color:#9eacc2;font-size:12px;margin-top:12px">لا يعني التعلم الآلي أنه أدق دائمًا؛ فالنتيجة تعتمد على البيانات والنموذج وطريقة التقييم وطبيعة المشكلة.</p>
-</div></section>
-<section class="section" id="genai"><div class="wrap">
-<div class="section-head"><span class="kicker">05 · GENERATIVE AI</span><h2>الذكاء الاصطناعي التوليدي: دور المبرمج يتطور</h2><p>أصبح المبرمج يتعامل مع نماذج تولّد نصوصًا أو صورًا أو شيفرات، ويحتاج إلى توجيهها واختبار نتائجها والتحقق منها.</p></div>
-<div class="two-col">
-<div class="info-box"><span class="tag">GenAI</span><h3>ما هو الذكاء الاصطناعي التوليدي؟</h3><p>نوع من أنظمة الذكاء الاصطناعي ينتج محتوى جديدًا استجابةً لمدخلات المستخدم، مثل النصوص والصور والصوت والشيفرات. تعتمد أنظمة كثيرة منه على نماذج تعلم عميق.</p></div>
-<div class="warning"><strong>ما المقصود بالهلوسة؟</strong>قد ينتج النموذج إجابة تبدو واثقة ومقنعة لكنها تحتوي على معلومات غير صحيحة أو مراجع غير موجودة. لذلك لا ينبغي اعتبار صياغة الإجابة الواثقة دليلًا على صحتها.</div>
-</div>
-<div class="section-head" style="margin:38px 0 18px"><h2 style="font-size:25px">كيف يتحقق المبرمج من صحة المخرجات؟</h2><p>علّم على الخطوات التي راجعتها لتتابع قائمة التحقق.</p></div>
-<div class="checklist" id="verify-list">
-<label class="check"><input type="checkbox"><span><b>الرجوع إلى مصادر موثوقة</b><small>تحقق من الادعاءات بالرجوع إلى توثيق رسمي أو مرجع علمي مناسب.</small></span></label>
-<label class="check"><input type="checkbox"><span><b>مقارنة المعلومات</b><small>لا تعتمد على إجابة واحدة؛ قارن المعلومة بمصدر مستقل آخر.</small></span></label>
-<label class="check"><input type="checkbox"><span><b>اختبار الشيفرة أو النتيجة</b><small>شغّل الاختبارات المناسبة وتحقق من الحالات المختلفة بدل الاكتفاء بالنص الناتج.</small></span></label>
-<label class="check"><input type="checkbox"><span><b>مراجعة بشرية</b><small>راجع السياق والافتراضات والنتيجة النهائية قبل استخدامها أو نشرها.</small></span></label>
-</div><div class="progress"><span id="progressbar"></span></div><small id="progresslabel" style="color:var(--muted)">0 من 4 خطوات مكتملة</small>
-<div class="question" style="margin-top:28px"><div class="qmark">✓</div><div><h3>الخلاصة</h3><p style="font-size:15px">يتحول دور المبرمج من كتابة جميع قواعد الحل يدويًا إلى تصميم الأنظمة وتجهيز البيانات وتدريب النماذج وتوجيه أدوات الذكاء الاصطناعي وتقييم نتائجها. ومع هذا التطور تظل مسؤولية التحقق من صحة المخرجات وفهم حدود التقنية جزءًا أساسيًا من عمله.</p></div></div>
-</div></section>
-<section class="section dark" id="team"><div class="wrap">
-<div class="section-head"><span class="kicker">THE RESEARCH TEAM</span><h2>فريق البحث</h2><p>خمسة أجزاء مترابطة تكوّن صورة واحدة عن تطور تقنيات الذكاء الاصطناعي.</p></div>
-<div class="team">
-<div class="person"><div class="avatar">ق</div><strong>أحمد قاسم</strong><small>AI · البرمجة التقليدية</small></div>
-<div class="person"><div class="avatar">ف</div><strong>أحمد فرحات</strong><small>GenAI · مشاركة السؤال الرابع</small></div>
-<div class="person"><div class="avatar">و</div><strong>أحمد وليد</strong><small>Deep Learning</small></div>
-<div class="person"><div class="avatar">آ</div><strong>آدم وليد</strong><small>المقارنة والتحليل</small></div>
-<div class="person"><div class="avatar">م</div><strong>أحمد مبارك</strong><small>Generative AI</small></div>
-</div>
-</div></section>
-<section class="section" id="references"><div class="wrap">
-<div class="section-head"><span class="kicker">REFERENCES & FURTHER READING</span><h2>المصادر والمراجع</h2><p>روابط تعليمية ورسمية للرجوع إلى المفاهيم الأساسية. أضيفوا المراجع التي اعتمدتم عليها فعليًا في النسخة النهائية.</p></div>
-<div class="refs">
-<div class="ref"><div><b>Google Machine Learning Crash Course</b><small>مفاهيم التعلم الآلي والتدريب والتقييم</small></div><a href="https://developers.google.com/machine-learning/crash-course" target="_blank" rel="noopener">فتح المصدر ↗</a></div>
-<div class="ref"><div><b>IBM — What is Artificial Intelligence?</b><small>مقدمة عن الذكاء الاصطناعي</small></div><a href="https://www.ibm.com/think/topics/artificial-intelligence" target="_blank" rel="noopener">فتح المصدر ↗</a></div>
-<div class="ref"><div><b>IBM — What is Machine Learning?</b><small>مفهوم التعلم الآلي وتطبيقاته</small></div><a href="https://www.ibm.com/think/topics/machine-learning" target="_blank" rel="noopener">فتح المصدر ↗</a></div>
-<div class="ref"><div><b>IBM — What is Deep Learning?</b><small>الشبكات العصبية والتعلم العميق</small></div><a href="https://www.ibm.com/think/topics/deep-learning" target="_blank" rel="noopener">فتح المصدر ↗</a></div>
-<div class="ref"><div><b>NIST — AI Risk Management Framework</b><small>إدارة مخاطر أنظمة الذكاء الاصطناعي</small></div><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">فتح المصدر ↗</a></div>
-<div class="ref"><div><b>Google — Responsible AI</b><small>مبادئ الاستخدام المسؤول للذكاء الاصطناعي</small></div><a href="https://ai.google/responsibility/" target="_blank" rel="noopener">فتح المصدر ↗</a></div>
-</div>
-</div></section>
-</main>
-<footer class="footer"><div class="wrap footer-inner"><div><strong>AI TECHNOLOGY HIERARCHY</strong><br><small>مشروع بحثي تعليمي · البرمجة والذكاء الاصطناعي</small></div><small>إعداد فريق الفراعنة · 2026</small></div></footer>
-<button class="backtop" id="backtop" aria-label="العودة للأعلى">↑</button>
-<script>
-const menu=document.getElementById('menubtn'),nav=document.getElementById('navlinks');
-menu.addEventListener('click',()=>nav.classList.toggle('open'));
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
-const topicData={
-ai:{tag:'المجال الأوسع',title:'Artificial Intelligence (AI)',text:'الذكاء الاصطناعي هو المجال الذي يهتم ببناء أنظمة تنفذ مهامًا تتطلب عادةً قدرات مثل الاستدلال أو التنبؤ أو فهم اللغة أو اتخاذ القرار.',example:'نظام يحدد ما إذا كانت رسالة البريد الإلكتروني مزعجة أو عادية.'},
-ml:{tag:'فرع من AI',title:'Machine Learning (ML)',text:'التعلم الآلي فرع من الذكاء الاصطناعي يمكّن الأنظمة من تعلم الأنماط من البيانات وتحسين التوقعات دون كتابة كل قاعدة يدويًا.',example:'تدريب نموذج على رسائل مصنفة مسبقًا ليتعلم التمييز بين المزعج والعادي.'},
-dl:{tag:'فرع من ML',title:'Deep Learning (DL)',text:'التعلم العميق يستخدم شبكات عصبية متعددة الطبقات لتعلم أنماط وتمثيلات معقدة من البيانات.',example:'تحليل النصوص واستخلاص أنماط تساعد في تصنيف الرسائل.'}
+<!-- الصفحة الرئيسية — سطح المكتب (Home Desktop) -->
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الفراعنة — تسلسل تقنيات الذكاء الاصطناعي | الرئيسية</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'pharaoh-gold': '#996515',
+        'metallic-gold': '#D4AF37',
+        'papyrus-cream': '#F4E6C1',
+        'nile-sage': '#556D4A',
+        'obsidian-ink': '#2C2C2C',
+        'light-primary': '#7B4E00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#996515',
+        'light-on-primary-container': '#FFF3E8',
+        'light-secondary': '#4D6543',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CFEBBF',
+        'light-on-secondary-container': '#536B48',
+        'light-tertiary': '#735C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#CBA72F',
+        'light-on-tertiary-container': '#4E3D00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F8',
+        'light-on-background': '#1B1C1C',
+        'light-surface': '#FCF9F8',
+        'light-surface-dim': '#DCD9D9',
+        'light-surface-bright': '#FCF9F8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3F2',
+        'light-surface-container': '#F0EDED',
+        'light-surface-container-high': '#EAE7E7',
+        'light-surface-container-highest': '#E4E2E1',
+        'light-on-surface': '#1B1C1C',
+        'light-surface-variant': '#F2DFCD',
+        'light-on-surface-variant': '#514537',
+        'light-outline': '#837566',
+        'light-outline-variant': '#D5C4B2',
+        'light-inverse-surface': '#303030',
+        'light-inverse-on-surface': '#F3F0F0',
+        'light-inverse-primary': '#FCBA64',
+        'dark-primary': '#FCBA64',
+        'dark-on-primary': '#462A00',
+        'dark-primary-container': '#996515',
+        'dark-on-primary-container': '#FFF3E8',
+        'dark-secondary': '#B3CEA5',
+        'dark-on-secondary': '#203618',
+        'dark-secondary-container': '#364D2D',
+        'dark-on-secondary-container': '#A2BD94',
+        'dark-tertiary': '#E9C349',
+        'dark-on-tertiary': '#3C2F00',
+        'dark-tertiary-container': '#CBA72F',
+        'dark-on-tertiary-container': '#4E3D00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131313',
+        'dark-on-background': '#E4E2E1',
+        'dark-surface': '#131313',
+        'dark-surface-dim': '#131313',
+        'dark-surface-bright': '#393939',
+        'dark-surface-container-lowest': '#0E0E0E',
+        'dark-surface-container-low': '#1B1C1C',
+        'dark-surface-container': '#1F2020',
+        'dark-surface-container-high': '#2A2A2A',
+        'dark-surface-container-highest': '#353535',
+        'dark-on-surface': '#E4E2E1',
+        'dark-surface-variant': '#514537',
+        'dark-on-surface-variant': '#D5C4B2',
+        'dark-outline': '#9D8E7E',
+        'dark-outline-variant': '#514537',
+        'dark-inverse-surface': '#E4E2E1',
+        'dark-inverse-on-surface': '#303030',
+        'dark-inverse-primary': '#845400',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cinzel"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Cairo"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '54px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-en': ['36px', { lineHeight: '44px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'display-en-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
 };
-document.querySelectorAll('.layer').forEach(btn=>btn.addEventListener('click',()=>{
-document.querySelectorAll('.layer').forEach(x=>x.classList.remove('selected'));btn.classList.add('selected');
-const d=topicData[btn.dataset.topic];document.getElementById('topic-panel').innerHTML='<span class="tag">'+d.tag+'</span><h3>'+d.title+'</h3><p>'+d.text+'</p><p><b>مثال:</b> '+d.example+'</p>';
-}));
-const checks=[...document.querySelectorAll('#verify-list input')],bar=document.getElementById('progressbar'),label=document.getElementById('progresslabel');
-function updateProgress(){const n=checks.filter(c=>c.checked).length;bar.style.width=(n/checks.length*100)+'%';label.textContent=n+' من 4 خطوات مكتملة';}
-checks.forEach(c=>c.addEventListener('change',updateProgress));
-const topbtn=document.getElementById('backtop');window.addEventListener('scroll',()=>topbtn.classList.toggle('show',window.scrollY>500));topbtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
-const sections=[...document.querySelectorAll('main section[id]')],links=[...nav.querySelectorAll('a')];const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id));}),{rootMargin:'-30% 0px -60% 0px'});sections.forEach(s=>observer.observe(s));
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=Cinzel:wght@600;700&amp;family=Reem+Kufi:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Navigation Shell -->
+  <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+      <!-- Brand Mark -->
+      <a href="#top" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-metallic-gold rounded">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOOvkq8xioqE_pG-6hfT26uoJxEqC39VVF82DHY3tDCu6uijtbR1sKc5YsBWKEA0OLHcYRrA0xu0oTaz_8cAUEdsh74BCKag1yv81vdsZFa514n4X96VUuN3xrhiBt2ag1csGCXYdHg1bCxpNy-kO-UuaKas-skN3-QcWUq5fiWDXTHNs7EnVyXOvZa71e_nFORvTJIzXiP6b2KyX1L-3cLfdVkgwzSwLSDnXYLzZ4jhgPhkW7qaH3cig" alt="شعار الفراعنة" class="w-10 h-10 object-contain rounded-full bg-papyrus-cream p-1 border border-pharaoh-gold">
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface leading-tight">الفراعنة</span>
+          <span data-design-text-token="label-sm" dir="ltr" class="font-display text-label-sm text-pharaoh-gold tracking-wider">PHARAOHS</span>
+        </div>
+      </a>
+
+      <!-- Primary Navigation -->
+      <nav aria-label="التنقل الرئيسي" class="flex items-center gap-gutter-lg">
+        <a href="#top" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary border-b-2 border-pharaoh-gold pb-1">الرئيسية</a>
+        <a href="#hierarchy" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">تسلسل الذكاء الاصطناعي</a>
+        <a href="#sections" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">التقليدية مقابل تعلم الآلة</a>
+        <a href="#sections" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">الذكاء التوليدي</a>
+        <a href="#team" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">فريق البحث</a>
+        <a href="#objectives" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">المراجع</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="flex-1">
+    <!-- Hero Section -->
+    <section class="max-w-7xl mx-auto px-page-margin py-section">
+      <div class="grid grid-cols-12 gap-gutter-xl items-center">
+        <!-- Hero Copy -->
+        <div class="col-span-6 flex flex-col gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm self-start px-gutter-md py-gutter-xs rounded-full bg-papyrus-cream border border-pharaoh-gold">
+            <span class="material-symbols-outlined text-pharaoh-gold text-[18px]" aria-hidden="true">school</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-obsidian-ink">البكالوريا المصرية • البرمجة والذكاء الاصطناعي</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h1 data-design-text-token="display-lg" class="font-headline text-display-lg text-light-on-surface text-balance">
+              فهم تطور الذكاء الاصطناعي
+            </h1>
+            <p data-design-text-token="title-lg" dir="ltr" class="font-display text-title-lg text-pharaoh-gold text-right">
+              Understanding the Evolution of Artificial Intelligence
+            </p>
+          </div>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+            منصة بحثية تعليمية تستكشف التسلسل الهرمي لتقنيات الذكاء الاصطناعي — من البرمجة التقليدية القائمة على القواعد إلى الذكاء الاصطناعي التوليدي — مع دراسة تطبيقية لتصنيف البريد الإلكتروني المزعج.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <!-- COMPONENT: button-primary -->
+            <a href="#hierarchy" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary border border-light-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-metallic-gold transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="text-label-lg font-label">استكشف تسلسل الذكاء الاصطناعي</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_downward</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="#research-question" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-surface-container-lowest text-light-primary border border-pharaoh-gold hover:bg-papyrus-cream focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-metallic-gold transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="text-label-lg font-label">اكتشف البحث</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive AI Hierarchy Illustration -->
+        <div id="hierarchy" class="col-span-6 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">التسلسل الهرمي للذكاء الاصطناعي</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">اضغط على أي طبقة في المخطط لاستعراض علاقتها ودور المبرمج فيها</p>
+            </div>
+            <span data-design-text-token="label-sm" dir="ltr" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant">AI → ML → DL → GenAI</span>
+          </div>
+
+          <!-- Nested Concentric Vector Diagram -->
+          <div class="flex flex-col items-center justify-center py-gutter-sm">
+            <svg viewBox="0 0 420 300" class="w-full max-w-md" role="img" aria-label="مخطط تفاعلي يوضح العلاقة الهرمية بين الذكاء الاصطناعي وتعلم الآلة والتعلم العميق والذكاء التوليدي">
+              <!-- AI Outer Ring -->
+              <g data-tier="ai" class="cursor-pointer transition-opacity duration-state-change hover:opacity-90" tabindex="0" role="button" aria-label="الذكاء الاصطناعي AI">
+                <rect x="10" y="10" width="400" height="280" rx="16" fill="#F4E6C1" stroke="#996515" stroke-width="2"></rect>
+                <text x="210" y="36" text-anchor="middle" fill="#2C2C2C" font-family="Cairo, sans-serif" font-size="14" font-weight="700">الذكاء الاصطناعي — Artificial Intelligence (AI)</text>
+              </g>
+              <!-- ML Middle Ring -->
+              <g data-tier="ml" class="cursor-pointer transition-opacity duration-state-change hover:opacity-90" tabindex="0" role="button" aria-label="تعلم الآلة ML">
+                <rect x="38" y="52" width="344" height="222" rx="14" fill="#FFFFFF" stroke="#556D4A" stroke-width="2"></rect>
+                <text x="210" y="78" text-anchor="middle" fill="#4D6543" font-family="Cairo, sans-serif" font-size="13" font-weight="700">تعلم الآلة — Machine Learning (ML)</text>
+              </g>
+              <!-- DL Inner Ring -->
+              <g data-tier="dl" class="cursor-pointer transition-opacity duration-state-change hover:opacity-90" tabindex="0" role="button" aria-label="التعلم العميق DL">
+                <rect x="66" y="96" width="288" height="162" rx="12" fill="#F6F3F2" stroke="#7B4E00" stroke-width="2"></rect>
+                <text x="210" y="122" text-anchor="middle" fill="#7B4E00" font-family="Cairo, sans-serif" font-size="13" font-weight="700">التعلم العميق — Deep Learning (DL)</text>
+              </g>
+              <!-- GenAI Core -->
+              <g data-tier="genai" class="cursor-pointer transition-opacity duration-state-change hover:opacity-90" tabindex="0" role="button" aria-label="الذكاء الاصطناعي التوليدي GenAI">
+                <rect x="96" y="140" width="228" height="100" rx="10" fill="#7B4E00" stroke="#D4AF37" stroke-width="2"></rect>
+                <text x="210" y="180" text-anchor="middle" fill="#FFFFFF" font-family="Cairo, sans-serif" font-size="14" font-weight="700">الذكاء الاصطناعي التوليدي</text>
+                <text x="210" y="204" text-anchor="middle" fill="#F4E6C1" font-family="Cinzel, serif" font-size="12" font-weight="700">Generative AI (GenAI)</text>
+              </g>
+            </svg>
+          </div>
+
+          <!-- Interactive Tier Explanation Panel -->
+          <div id="tier-detail" class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span id="tier-title" data-design-text-token="title-md" class="font-title text-title-md text-light-primary">الذكاء الاصطناعي (AI)</span>
+              <span id="tier-badge" data-design-text-token="label-sm" dir="ltr" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-papyrus-cream text-obsidian-ink border border-pharaoh-gold">المجال الأوسع</span>
+            </div>
+            <p id="tier-desc" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">
+              المظلة الشاملة لبناء أنظمة تحاكي القدرات الذهنية البشرية، وتشمل الأنظمة المعتمدة على القواعد الصريحة التي يكتبها المبرمج يدوياً وكذلك الأنظمة المتعلمة من البيانات.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Central Research Question Highlight -->
+    <section id="research-question" class="bg-papyrus-cream border-y border-pharaoh-gold py-section">
+      <div class="max-w-5xl mx-auto px-page-margin flex flex-col items-center text-center gap-gutter-md">
+        <span data-design-text-token="label-lg" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-primary border border-pharaoh-gold font-label text-label-lg">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">help_outline</span>
+          السؤال البحثي المركزي
+        </span>
+        <blockquote data-design-text-token="headline-lg" class="font-headline text-headline-lg text-obsidian-ink text-balance leading-relaxed">
+          «إلى أي مدى يختلف دور المبرمج بين كتابة القواعد صراحةً في البرمجة التقليدية وتدريب نموذج تعلم الآلة عند حل مشكلة تصنيف البريد الإلكتروني المزعج؟»
+        </blockquote>
+        <p data-design-text-token="body-sm" dir="ltr" class="font-body text-body-sm text-light-on-surface-variant max-w-3xl">
+          To what extent does the programmer&#39;s role differ between explicitly writing rules in traditional programming and training a machine learning model when solving spam email classification?
+        </p>
+      </div>
+    </section>
+
+    <!-- Spam Email Classification Intro -->
+    <section class="max-w-7xl mx-auto px-page-margin py-section">
+      <div class="grid grid-cols-12 gap-gutter-xl items-stretch">
+        <div class="col-span-5 flex flex-col justify-center gap-gutter-md">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-nile-sage">دراسة الحالة التطبيقية</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">تصنيف البريد الإلكتروني المزعج</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            نستخدم مشكلة <span dir="ltr" class="font-semibold text-light-on-surface">Spam Email Classification</span> كخيط علمي موحد عبر صفحات البحث لمقارنة كيفية عمل القواعد الصريحة مقابل النماذج المدربة على آلاف الرسائل المصنفة.
+          </p>
+        </div>
+
+        <div class="col-span-7 grid grid-cols-2 gap-gutter-md items-stretch">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm h-full">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-pharaoh-gold text-[22px]" aria-hidden="true">rule</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">النهج التقليدي (القواعد)</h3>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+              يكتب المبرمج شروطاً ثابتة مثل فحص كلمات محددة أو روابط مشبوهة: إذا تحقق الشرط ← رسالة مزعجة.
+            </p>
+            <div class="mt-auto pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between text-label-sm font-label text-light-primary" dir="ltr">
+              <span>Input + Rules</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              <span>Classification</span>
+            </div>
+          </div>
+
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm h-full">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-nile-sage text-[22px]" aria-hidden="true">model_training</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">نهج تعلم الآلة (البيانات)</h3>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+              يزوّد المبرمج النموذج ببيانات مصنفة مسبقاً ليستنتج الأنماط تلقائياً ويصنف الرسائل الجديدة بدقة قابلة للقياس.
+            </p>
+            <div class="mt-auto pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between text-label-sm font-label text-nile-sage" dir="ltr">
+              <span>Data + Labels</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              <span>Trained Model</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Five Research Sections Preview -->
+    <section id="sections" class="bg-light-surface-container-low border-y border-light-outline-variant py-section">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex items-end justify-between gap-gutter-md">
+          <div>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-pharaoh-gold">محاور البحث الخمسة</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">أقسام الدراسة العلمية</h2>
+          </div>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">٥ وحدات تعليمية مترابطة من إعداد طلاب الفريق</span>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Section 1 -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <header>
+              <span data-design-text-token="label-sm" class="inline-block px-gutter-sm py-gutter-xs rounded-full bg-papyrus-cream text-obsidian-ink font-label text-label-sm mb-gutter-sm">القسم ١ • الطالب: أحمد قاسم</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">فهم الذكاء الاصطناعي</h3>
+              <p data-design-text-token="body-sm" dir="ltr" class="font-body text-body-sm text-light-on-surface-variant text-right">Understanding AI &amp; Explicit Rules</p>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              تعريف الذكاء الاصطناعي، والبرمجة التقليدية القائمة على القواعد، ومخطط تدفق تصنيف البريد المزعج يدوياً.
+            </p>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant">
+              <span data-design-text-token="label-lg" class="inline-flex items-center gap-gutter-xs text-light-primary font-label text-label-lg">
+                <span>استعراض المحور</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+              </span>
+            </footer>
+          </article>
+
+          <!-- Section 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <header>
+              <span data-design-text-token="label-sm" class="inline-block px-gutter-sm py-gutter-xs rounded-full bg-papyrus-cream text-obsidian-ink font-label text-label-sm mb-gutter-sm">القسم ٢ • الطالب: أحمد فرحات</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">تعلم الآلة</h3>
+              <p data-design-text-token="body-sm" dir="ltr" class="font-body text-body-sm text-light-on-surface-variant text-right">Machine Learning &amp; Supervised Learning</p>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              مفهوم التعلم الخاضع للإشراف ومراحل جمع البيانات وتسميتها وتدريب النموذج واختباره وأثر جودة البيانات.
+            </p>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant">
+              <span data-design-text-token="label-lg" class="inline-flex items-center gap-gutter-xs text-light-primary font-label text-label-lg">
+                <span>استعراض المحور</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+              </span>
+            </footer>
+          </article>
+
+          <!-- Section 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <header>
+              <span data-design-text-token="label-sm" class="inline-block px-gutter-sm py-gutter-xs rounded-full bg-papyrus-cream text-obsidian-ink font-label text-label-sm mb-gutter-sm">القسم ٣ • الطالب: أحمد وليد</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">التعلم العميق</h3>
+              <p data-design-text-token="body-sm" dir="ltr" class="font-body text-body-sm text-light-on-surface-variant text-right">Deep Learning &amp; Neural Networks</p>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              الشبكات العصبية الاصطناعية وطبقات الإدخال والطبقات المخفية والإخراج، ودور المبرمج في تصميمها.
+            </p>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant">
+              <span data-design-text-token="label-lg" class="inline-flex items-center gap-gutter-xs text-light-primary font-label text-label-lg">
+                <span>استعراض المحور</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+              </span>
+            </footer>
+          </article>
+
+          <!-- Section 4 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <header>
+              <span data-design-text-token="label-sm" class="inline-block px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm mb-gutter-sm">القسم ٤ • الطالب: آدم وليد</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">التقليدية مقابل تعلم الآلة</h3>
+              <p data-design-text-token="body-sm" dir="ltr" class="font-body text-body-sm text-light-on-surface-variant text-right">Traditional vs. Machine Learning</p>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              مقارنة تحليلية بين المهام، الجهد البشري، متطلبات البيانات، الدقة، وقابلية التفسير في تصنيف البريد.
+            </p>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant">
+              <span data-design-text-token="label-lg" class="inline-flex items-center gap-gutter-xs text-light-primary font-label text-label-lg">
+                <span>استعراض المحور</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+              </span>
+            </footer>
+          </article>
+
+          <!-- Section 5 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="col-span-2 bg-light-surface-container-lowest border-2 border-pharaoh-gold rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <header>
+              <span data-design-text-token="label-sm" class="inline-block px-gutter-sm py-gutter-xs rounded-full bg-papyrus-cream text-obsidian-ink border border-pharaoh-gold font-label text-label-sm mb-gutter-sm">القسم ٥ • الطالبان: أحمد مبارك وأحمد فرحات</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">الذكاء الاصطناعي التوليدي والتحقق من الهلوسة</h3>
+              <p data-design-text-token="body-sm" dir="ltr" class="font-body text-body-sm text-light-on-surface-variant text-right">Generative AI &amp; Output Verification</p>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+              كيف يولد الذكاء التوليدي محتوى جديداً، لماذا تحدث ظاهرة الهلوسة الرقمية (<span dir="ltr">AI Hallucination</span>)، وكيف يتحقق المبرمج من صحة المخرجات عبر فحص المصادر والاختبار والمراجعة البشرية.
+            </p>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant">
+              <span data-design-text-token="label-lg" class="inline-flex items-center gap-gutter-xs text-light-primary font-label text-label-lg">
+                <span>استعراض المحور</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+              </span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Objectives & Key Findings -->
+    <section id="objectives" class="max-w-7xl mx-auto px-page-margin py-section">
+      <div class="grid grid-cols-2 gap-gutter-xl items-stretch">
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-pharaoh-gold text-[22px]" aria-hidden="true">flag</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">أهداف البحث</h2>
+          </div>
+          <ul class="flex flex-col gap-gutter-sm text-body-md font-body text-light-on-surface-variant list-disc list-inside">
+            <li>توضيح الفروق المفاهيمية بين <span dir="ltr">AI</span> و <span dir="ltr">ML</span> و <span dir="ltr">DL</span> و <span dir="ltr">GenAI</span> بعيداً عن الخلط الشائع.</li>
+            <li>تحليل تحول دور المبرمج من كاتب قواعد ثابتة إلى مهندس بيانات ومقيّم للنماذج.</li>
+            <li>ترسيخ ثقافة التحقق العلمي من مخرجات الذكاء التوليدي وتفادي الهلوسة الرقمية.</li>
+          </ul>
+        </div>
+
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-nile-sage text-[22px]" aria-hidden="true">insights</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">أبرز النتائج</h2>
+          </div>
+          <ul class="flex flex-col gap-gutter-sm text-body-md font-body text-light-on-surface-variant list-disc list-inside">
+            <li>البرمجة التقليدية تتفوق في الشفافية وقابلية التفسير عندما تكون القواعد محددة وثابتة.</li>
+            <li>تعلم الآلة يتعامل بمرونة أعلى مع الأنماط المتغيرة في البريد المزعج بشرط جودة البيانات.</li>
+            <li>المراجعة البشرية والتحقق من المصادر يظلان مسؤولية أساسية للمبرمج في عصر <span dir="ltr">GenAI</span>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Team Introduction -->
+    <section id="team" class="bg-light-surface-container-low border-t border-light-outline-variant py-section">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-pharaoh-gold">فريق العمل</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">فريق البحث الطلابي</h2>
+        </div>
+
+        <div class="grid grid-cols-5 gap-gutter-md items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOOvkq8xioqE_pG-6hfT26uoJxEqC39VVF82DHY3tDCu6uijtbR1sKc5YsBWKEA0OLHcYRrA0xu0oTaz_8cAUEdsh74BCKag1yv81vdsZFa514n4X96VUuN3xrhiBt2ag1csGCXYdHg1bCxpNy-kO-UuaKas-skN3-QcWUq5fiWDXTHNs7EnVyXOvZa71e_nFORvTJIzXiP6b2KyX1L-3cLfdVkgwzSwLSDnXYLzZ4jhgPhkW7qaH3cig" alt="شعار الفراعنة" class="w-10 h-10 object-contain rounded-full bg-papyrus-cream p-1 border border-pharaoh-gold">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">أحمد قاسم</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">الذكاء الاصطناعي والبرمجة التقليدية</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOOvkq8xioqE_pG-6hfT26uoJxEqC39VVF82DHY3tDCu6uijtbR1sKc5YsBWKEA0OLHcYRrA0xu0oTaz_8cAUEdsh74BCKag1yv81vdsZFa514n4X96VUuN3xrhiBt2ag1csGCXYdHg1bCxpNy-kO-UuaKas-skN3-QcWUq5fiWDXTHNs7EnVyXOvZa71e_nFORvTJIzXiP6b2KyX1L-3cLfdVkgwzSwLSDnXYLzZ4jhgPhkW7qaH3cig" alt="شعار الفراعنة" class="w-10 h-10 object-contain rounded-full bg-papyrus-cream p-1 border border-pharaoh-gold">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">أحمد فرحات</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">تعلم الآلة (<span dir="ltr">ML</span>)</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOOvkq8xioqE_pG-6hfT26uoJxEqC39VVF82DHY3tDCu6uijtbR1sKc5YsBWKEA0OLHcYRrA0xu0oTaz_8cAUEdsh74BCKag1yv81vdsZFa514n4X96VUuN3xrhiBt2ag1csGCXYdHg1bCxpNy-kO-UuaKas-skN3-QcWUq5fiWDXTHNs7EnVyXOvZa71e_nFORvTJIzXiP6b2KyX1L-3cLfdVkgwzSwLSDnXYLzZ4jhgPhkW7qaH3cig" alt="شعار الفراعنة" class="w-10 h-10 object-contain rounded-full bg-papyrus-cream p-1 border border-pharaoh-gold">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">أحمد وليد</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">التعلم العميق (<span dir="ltr">DL</span>)</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOOvkq8xioqE_pG-6hfT26uoJxEqC39VVF82DHY3tDCu6uijtbR1sKc5YsBWKEA0OLHcYRrA0xu0oTaz_8cAUEdsh74BCKag1yv81vdsZFa514n4X96VUuN3xrhiBt2ag1csGCXYdHg1bCxpNy-kO-UuaKas-skN3-QcWUq5fiWDXTHNs7EnVyXOvZa71e_nFORvTJIzXiP6b2KyX1L-3cLfdVkgwzSwLSDnXYLzZ4jhgPhkW7qaH3cig" alt="شعار الفراعنة" class="w-10 h-10 object-contain rounded-full bg-papyrus-cream p-1 border border-pharaoh-gold">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">آدم وليد</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">البرمجة التقليدية مقابل تعلم الآلة</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOOvkq8xioqE_pG-6hfT26uoJxEqC39VVF82DHY3tDCu6uijtbR1sKc5YsBWKEA0OLHcYRrA0xu0oTaz_8cAUEdsh74BCKag1yv81vdsZFa514n4X96VUuN3xrhiBt2ag1csGCXYdHg1bCxpNy-kO-UuaKas-skN3-QcWUq5fiWDXTHNs7EnVyXOvZa71e_nFORvTJIzXiP6b2KyX1L-3cLfdVkgwzSwLSDnXYLzZ4jhgPhkW7qaH3cig" alt="شعار الفراعنة" class="w-10 h-10 object-contain rounded-full bg-papyrus-cream p-1 border border-pharaoh-gold">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">أحمد مبارك</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">الذكاء التوليدي والهلوسة الرقمية</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Shell -->
+  <footer class="bg-obsidian-ink text-light-inverse-on-surface border-t border-pharaoh-gold py-gutter-xl">
+    <div class="max-w-7xl mx-auto px-page-margin flex items-center justify-between gap-gutter-lg">
+      <div class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOOvkq8xioqE_pG-6hfT26uoJxEqC39VVF82DHY3tDCu6uijtbR1sKc5YsBWKEA0OLHcYRrA0xu0oTaz_8cAUEdsh74BCKag1yv81vdsZFa514n4X96VUuN3xrhiBt2ag1csGCXYdHg1bCxpNy-kO-UuaKas-skN3-QcWUq5fiWDXTHNs7EnVyXOvZa71e_nFORvTJIzXiP6b2KyX1L-3cLfdVkgwzSwLSDnXYLzZ4jhgPhkW7qaH3cig" alt="شعار الفراعنة" class="w-8 h-8 object-contain rounded-full bg-papyrus-cream p-1">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">الفراعنة — مشروع البكالوريا المصرية في البرمجة والذكاء الاصطناعي</span>
+      </div>
+      <span data-design-text-token="label-sm" dir="ltr" class="font-display text-label-sm text-metallic-gold">Learn • Research • Innovate</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var details = {
+        ai: {
+          title: 'الذكاء الاصطناعي (AI)',
+          badge: 'المجال الأوسع',
+          desc: 'المظلة الشاملة لبناء أنظمة تحاكي القدرات الذهنية البشرية، وتشمل الأنظمة المعتمدة على القواعد الصريحة التي يكتبها المبرمج يدوياً وكذلك الأنظمة المتعلمة من البيانات.'
+        },
+        ml: {
+          title: 'تعلم الآلة (ML)',
+          badge: 'فرع من AI',
+          desc: 'يتعلم النموذج الأنماط من بيانات تاريخية مصنفة بدلاً من كتابة كل قاعدة يدوياً، وينتقل دور المبرمج إلى تجهيز البيانات وضبط التدريب وتقييم الدقة.'
+        },
+        dl: {
+          title: 'التعلم العميق (DL)',
+          badge: 'فرع من ML',
+          desc: 'يعتمد على الشبكات العصبية الاصطناعية متعددة الطبقات (إدخال، مخفية، إخراج) لاستخلاص التمثيلات المعقدة من البيانات الضخمة.'
+        },
+        genai: {
+          title: 'الذكاء الاصطناعي التوليدي (GenAI)',
+          badge: 'تطبيق متقدم ضمن DL',
+          desc: 'نماذج عميقة مدربة على توليد نصوص أو صور أو شيفرات برمجية جديدة، مما يتطلب من المبرمج مهارات التحقق من المصادر واكتشاف الهلوسة الرقمية.'
+        }
+      };
+
+      var titleEl = document.getElementById('tier-title');
+      var badgeEl = document.getElementById('tier-badge');
+      var descEl = document.getElementById('tier-desc');
+      var tiers = document.querySelectorAll('[data-tier]');
+
+      function selectTier(key) {
+        var data = details[key];
+        if (!data) return;
+        titleEl.textContent = data.title;
+        badgeEl.textContent = data.badge;
+        descEl.textContent = data.desc;
+      }
+
+      tiers.forEach(function (el) {
+        el.addEventListener('click', function () {
+          selectTier(el.getAttribute('data-tier'));
+        });
+        el.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            selectTier(el.getAttribute('data-tier'));
+          }
+        });
+      });
+    })();
+  </script>
+
+
 </body></html>
