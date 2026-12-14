@@ -166,12 +166,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <!-- Primary Navigation -->
       <nav aria-label="التنقل الرئيسي" class="flex items-center gap-gutter-lg">
-        <a href="#top" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary border-b-2 border-pharaoh-gold pb-1">الرئيسية</a>
-        <a href="#hierarchy" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">تسلسل الذكاء الاصطناعي</a>
-        <a href="#sections" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">التقليدية مقابل تعلم الآلة</a>
-        <a href="#sections" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">الذكاء التوليدي</a>
-        <a href="#team" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">فريق البحث</a>
-        <a href="#objectives" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">المراجع</a>
+        <a href="index.html#top" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary border-b-2 border-pharaoh-gold pb-1">الرئيسية</a>
+        <a href="index.html#hierarchy" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">التسلسل الهيكلي</a>
+        <a href="index.html#sections" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">الأقسام البحثية</a>
+        <a href="#sections" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">الأقسام البحثية</a>
+        <a href="index.html#team" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">فريق البحث</a>
+        <a href="index.html#objectives" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">المراجع</a>
       </nav>
     </div>
   </header>
@@ -337,7 +337,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">٥ وحدات تعليمية مترابطة من إعداد طلاب الفريق</span>
         </div>
 
-        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
           <!-- Section 1 -->
           <!-- COMPONENT: card-action -->
           <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
@@ -351,7 +351,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </p>
             <footer class="pt-gutter-sm border-t border-light-outline-variant">
               <span data-design-text-token="label-lg" class="inline-flex items-center gap-gutter-xs text-light-primary font-label text-label-lg">
-                <span>استعراض المحور</span>
+                <a href="ai-traditional.html" class="hover:underline">استعراض المحور</a>
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
               </span>
             </footer>
@@ -369,7 +369,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </p>
             <footer class="pt-gutter-sm border-t border-light-outline-variant">
               <span data-design-text-token="label-lg" class="inline-flex items-center gap-gutter-xs text-light-primary font-label text-label-lg">
-                <span>استعراض المحور</span>
+                <a href="machine-learning.html" class="hover:underline">استعراض المحور</a>
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
               </span>
             </footer>
@@ -387,7 +387,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </p>
             <footer class="pt-gutter-sm border-t border-light-outline-variant">
               <span data-design-text-token="label-lg" class="inline-flex items-center gap-gutter-xs text-light-primary font-label text-label-lg">
-                <span>استعراض المحور</span>
+                <a href="deep-learning.html" class="hover:underline">استعراض المحور</a>
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
               </span>
             </footer>
@@ -405,7 +405,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </p>
             <footer class="pt-gutter-sm border-t border-light-outline-variant">
               <span data-design-text-token="label-lg" class="inline-flex items-center gap-gutter-xs text-light-primary font-label text-label-lg">
-                <span>استعراض المحور</span>
+                <a href="comparison.html" class="hover:underline">استعراض المحور</a>
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
               </span>
             </footer>
@@ -423,7 +423,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </p>
             <footer class="pt-gutter-sm border-t border-light-outline-variant">
               <span data-design-text-token="label-lg" class="inline-flex items-center gap-gutter-xs text-light-primary font-label text-label-lg">
-                <span>استعراض المحور</span>
+                <a href="generative-ai.html" class="hover:underline">استعراض المحور</a>
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
               </span>
             </footer>
@@ -434,7 +434,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <!-- Research Objectives & Key Findings -->
     <section id="objectives" class="max-w-7xl mx-auto px-page-margin py-section">
-      <div class="grid grid-cols-2 gap-gutter-xl items-stretch">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
         <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
           <div class="flex items-center gap-gutter-sm">
             <span class="material-symbols-outlined text-pharaoh-gold text-[22px]" aria-hidden="true">flag</span>
@@ -469,7 +469,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">فريق البحث الطلابي</h2>
         </div>
 
-        <div class="grid grid-cols-5 gap-gutter-md items-stretch">
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-gutter-md items-stretch">
           <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm h-full">
             <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOOvkq8xioqE_pG-6hfT26uoJxEqC39VVF82DHY3tDCu6uijtbR1sKc5YsBWKEA0OLHcYRrA0xu0oTaz_8cAUEdsh74BCKag1yv81vdsZFa514n4X96VUuN3xrhiBt2ag1csGCXYdHg1bCxpNy-kO-UuaKas-skN3-QcWUq5fiWDXTHNs7EnVyXOvZa71e_nFORvTJIzXiP6b2KyX1L-3cLfdVkgwzSwLSDnXYLzZ4jhgPhkW7qaH3cig" alt="شعار الفراعنة" class="w-10 h-10 object-contain rounded-full bg-papyrus-cream p-1 border border-pharaoh-gold">
             <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">أحمد قاسم</h3>
